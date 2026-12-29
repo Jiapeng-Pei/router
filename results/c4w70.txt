@@ -1,0 +1,13 @@
+c4w70 s1 main queued  16.2%  TTFT p50    79 p99    5961 mean    550 ms  max/mean 1.64  hit 96.09%  {'prefix_miss': 4.0, 'prefix_hit': 800.0}
+c4w70 s1 fix  queued   0.0%  TTFT p50    76 p99     105 mean     76 ms  max/mean 1.15  hit 96.09%  {'prefix_hit': 800.0, 'prefix_miss': 4.0}
+c4w70 s2 main queued   8.8%  TTFT p50    79 p99    2576 mean    187 ms  max/mean 1.49  hit 94.98%  {'prefix_miss': 4.0, 'prefix_hit': 800.0}
+c4w70 s2 fix  queued   0.4%  TTFT p50    77 p99     105 mean     80 ms  max/mean 1.16  hit 94.98%  {'prefix_miss': 4.0, 'prefix_hit': 800.0}
+c4w70 s3 main queued  10.4%  TTFT p50    79 p99    4088 mean    305 ms  max/mean 1.49  hit 93.90%  {'prefix_miss': 4.0, 'prefix_hit': 800.0}
+c4w70 s3 fix  queued   0.0%  TTFT p50    77 p99     107 mean     78 ms  max/mean 1.16  hit 93.90%  {'prefix_miss': 4.0, 'prefix_hit': 800.0}
+c4w70 s4 main queued   8.0%  TTFT p50    81 p99    2761 mean    205 ms  max/mean 1.47  hit 92.68%  {'prefix_miss': 4.0, 'prefix_hit': 800.0}
+c4w70 s4 fix  queued   0.0%  TTFT p50    79 p99     105 mean     79 ms  max/mean 1.17  hit 92.68%  {'prefix_hit': 800.0, 'prefix_miss': 4.0}
+c4w70 s5 main queued   9.2%  TTFT p50    83 p99    2856 mean    225 ms  max/mean 1.41  hit 91.59%  {'prefix_hit': 800.0, 'prefix_miss': 4.0}
+c4w70 s5 fix  queued   0.5%  TTFT p50    81 p99     216 mean     88 ms  max/mean 1.14  hit 91.59%  {'prefix_hit': 800.0, 'prefix_miss': 4.0}
+== c4w70 main mean over 5 seeds: queued 0.1052, p50 80.33, p99 3648, mean 294.4, maxmean 1.503, hit 0.9385; median p99 2856 ms
+== c4w70 fix  mean over 5 seeds: queued 0.00175, p50 77.98, p99 127.5, mean 80.16, maxmean 1.155, hit 0.9385; median p99 105 ms
+== c4w70 fix queues less in 5/5 seeds; largest hit-rate drop 0.00 points

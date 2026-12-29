@@ -1,0 +1,9 @@
+EMULATED workers, real router, 3-turn chats. queued = TTFT > 0.4 s; seconds are emulated.
+REPEATED OPENERS load 70% s1 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.6% (turn 2 94.4%)  queued  8.6%  p99 2.32s
+REPEATED OPENERS load 70% s1 fix      turn 2 on same worker  90.0%  turn 3 100.0%  hit rate 95.2% (turn 2 93.2%)  queued  0.4%  p99 0.10s
+REPEATED OPENERS load 70% s3 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.1% (turn 2 94.3%)  queued  8.3%  p99 2.86s
+REPEATED OPENERS load 70% s3 fix      turn 2 on same worker  90.2%  turn 3 100.0%  hit rate 94.6% (turn 2 93.0%)  queued  0.4%  p99 0.10s
+REPEATED OPENERS load 70% s5 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.3% (turn 2 94.5%)  queued  4.3%  p99 1.41s
+REPEATED OPENERS load 70% s5 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.3% (turn 2 94.5%)  queued  1.1%  p99 0.51s
+== REPEATED OPENERS load 70% main     mean: turn 2 same 100.0%, turn 3 same 100.0%, hit rate 95.31%, turn 2 hit 94.38%, queued 7.1%, p99 2.20s
+== REPEATED OPENERS load 70% fix      mean: turn 2 same 93.4%, turn 3 same 100.0%, hit rate 95.04%, turn 2 hit 93.56%, queued 0.6%, p99 0.24s

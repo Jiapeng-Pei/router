@@ -1,0 +1,29 @@
+EMULATED workers, real router, 3-turn chats. queued = TTFT > 0.4 s; seconds are emulated.
+load 30% s1 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.2% (turn 2 94.6%)  queued  0.0%  p99 0.09s
+load 30% s1 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.2% (turn 2 94.6%)  queued  0.0%  p99 0.09s
+load 30% s3 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.8% (turn 2 94.2%)  queued  0.0%  p99 0.08s
+load 30% s3 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.8% (turn 2 94.2%)  queued  0.0%  p99 0.08s
+load 30% s5 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.1% (turn 2 94.9%)  queued  0.0%  p99 0.09s
+load 30% s5 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.1% (turn 2 94.9%)  queued  0.0%  p99 0.09s
+== load 30% main     mean: turn 2 same 100.0%, turn 3 same 100.0%, hit rate 94.71%, turn 2 hit 94.55%, queued 0.0%, p99 0.09s
+== load 30% fix      mean: turn 2 same 100.0%, turn 3 same 100.0%, hit rate 94.71%, turn 2 hit 94.55%, queued 0.0%, p99 0.09s
+load 70% s1 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.3% (turn 2 94.6%)  queued  8.3%  p99 2.52s
+load 70% s1 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.3% (turn 2 94.6%)  queued  3.3%  p99 1.15s
+load 70% s2 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.8% (turn 2 94.3%)  queued  0.4%  p99 0.23s
+load 70% s2 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.8% (turn 2 94.3%)  queued 12.7%  p99 6.17s
+load 70% s3 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.7% (turn 2 94.5%)  queued 10.1%  p99 2.63s
+load 70% s3 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.7% (turn 2 94.5%)  queued  1.4%  p99 0.63s
+load 70% s4 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.5% (turn 2 94.7%)  queued  0.9%  p99 0.28s
+load 70% s4 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.5% (turn 2 94.7%)  queued 10.6%  p99 2.36s
+load 70% s5 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.2% (turn 2 94.8%)  queued  8.6%  p99 2.09s
+load 70% s5 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 94.2% (turn 2 94.8%)  queued  1.7%  p99 0.69s
+== load 70% main     mean: turn 2 same 100.0%, turn 3 same 100.0%, hit rate 94.71%, turn 2 hit 94.59%, queued 10.0%, p99 3.15s
+== load 70% fix      mean: turn 2 same 100.0%, turn 3 same 100.0%, hit rate 94.71%, turn 2 hit 94.59%, queued 1.6%, p99 0.60s
+REPEATED OPENERS load 70% s1 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.7% (turn 2 94.6%)  queued 23.3%  p99 4.65s
+REPEATED OPENERS load 70% s1 fix      turn 2 on same worker  65.7%  turn 3 100.0%  hit rate 95.7% (turn 2 94.6%)  queued  1.1%  p99 0.49s
+REPEATED OPENERS load 70% s3 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.2% (turn 2 94.5%)  queued  5.7%  p99 2.47s
+REPEATED OPENERS load 70% s3 fix      turn 2 on same worker  62.7%  turn 3 100.0%  hit rate 95.2% (turn 2 94.5%)  queued  0.4%  p99 0.10s
+REPEATED OPENERS load 70% s5 main     turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.3% (turn 2 94.7%)  queued  1.8%  p99 0.75s
+REPEATED OPENERS load 70% s5 fix      turn 2 on same worker 100.0%  turn 3 100.0%  hit rate 95.3% (turn 2 94.7%)  queued  0.5%  p99 0.12s
+== REPEATED OPENERS load 70% main     mean: turn 2 same 100.0%, turn 3 same 100.0%, hit rate 95.39%, turn 2 hit 94.63%, queued 10.3%, p99 2.62s
+== REPEATED OPENERS load 70% fix      mean: turn 2 same 76.1%, turn 3 same 100.0%, hit rate 95.39%, turn 2 hit 94.63%, queued 0.7%, p99 0.24s
